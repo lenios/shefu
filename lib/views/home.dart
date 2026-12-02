@@ -194,7 +194,7 @@ class _HomePageState extends State<HomePage> {
         100.0 + (entries[index].isVariant ? 0 : variantsByEntry[index].length * 25.0),
     ];
     final maxItemExtent = itemExtents.reduce((first, second) => first > second ? first : second);
-    final padding = EdgeInsets.all(0);
+    final padding = EdgeInsets.only(bottom: MediaQuery.of(context).padding.bottom + 78.0);
 
     Widget buildItem(BuildContext context, int index) {
       final entry = entries[index];

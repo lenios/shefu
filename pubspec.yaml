@@ -4,11 +4,11 @@ description: Offline recipes manager
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: "none" # Remove this line if you wish to publish to pub.dev
 
-version: 4.6.1+2913
+version: 4.6.2+2923
 
 environment:
   sdk: ^3.14.0
-  flutter: 3.50.0
+  flutter: 3.50.1
 
 dependencies:
   file_picker: ^13.3.3
